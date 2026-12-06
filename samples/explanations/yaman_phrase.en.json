@@ -1,0 +1,77 @@
+{
+  "summary": "This phrase moves gracefully around Ni, Re and Ga and uses tivra Ma (the sharp Ma), which gives it a bright, glowing sound. It rises from the lower Ni to upper Sa and comes back down step by step. Starting phrases from lower Ni and touching Re and Ga is the classic opening of raga Yaman.",
+  "likely_ragas": [
+    {
+      "name": "Yaman",
+      "carnatic_equivalent": "Kalyani",
+      "thaat": "Kalyan",
+      "fit": "strong",
+      "why": "All seven notes are used with tivra Ma, and the phrases N. R G R S and N. D. N. R S are typical Yaman openings. Going up, the phrase N. R G M D N S' skips Sa and Pa, exactly as Yaman usually does.",
+      "swaras_heard": [
+        "S",
+        "R",
+        "G",
+        "M",
+        "P",
+        "D",
+        "N"
+      ],
+      "swaras_not_heard": []
+    },
+    {
+      "name": "Bilawal",
+      "carnatic_equivalent": "Shankarabharanam",
+      "thaat": "Bilawal",
+      "fit": "weak",
+      "why": "Bilawal has the same notes except that its Ma is shuddha. Because this phrase clearly uses tivra Ma, Bilawal is unlikely.",
+      "swaras_heard": [
+        "S",
+        "R",
+        "G",
+        "P",
+        "D",
+        "N"
+      ],
+      "swaras_not_heard": [
+        "m"
+      ]
+    }
+  ],
+  "western_scale": {
+    "name": "C Lydian",
+    "why": "A major scale with a raised fourth (F#) is the Lydian mode, the Western cousin of Yaman's note set."
+  },
+  "mood_and_time": "Traditionally Yaman is sung in the first part of the night, just after sunset. It is described as peaceful and devotional with a romantic warmth (shant and shringar rasa).",
+  "intonation_feedback": "These sample notes were typed in, so they are perfectly in tune. When you sing it yourself, the page will show which swaras drifted sharp or flat.",
+  "practice_tips": [
+    "Practise with a tanpura or drone app on C so you can hear exactly where Sa is.",
+    "Tivra Ma is the heart of Yaman: hold M for four beats and check it sits just a semitone below Pa.",
+    "Sing N. R G R S slowly ten times, letting Re lean gently towards Ga.",
+    "Avoid resting on Sa or Pa when going up; let the phrase climb N R G M D N S'."
+  ],
+  "exercises": [
+    {
+      "title": "Yaman aroha and avaroha",
+      "sargam": "N. R G M D N S' , S' N D P M G R S",
+      "how": "Sing slowly at 60 bpm, one note per beat, three times. Then double the speed."
+    },
+    {
+      "title": "Opening phrase",
+      "sargam": "N. R G R S , N. D. N. R S",
+      "how": "Repeat five times, softly, with a drone on Sa. Listen for a smooth glide from Ni to Re."
+    },
+    {
+      "title": "Tivra Ma steps",
+      "sargam": "G M P , M G R , G M D N S'",
+      "how": "Sing in one breath per group. Keep M bright and slightly higher than you expect."
+    }
+  ],
+  "songs_to_explore": [
+    "Eri aali piya bin (traditional bandish in Yaman)",
+    "Jab deep jale aana (film Chitchor, 1976)"
+  ],
+  "caveats": [
+    "A short phrase cannot fully prove a raga; Yaman Kalyan, for example, uses the same notes plus a touch of shuddha Ma.",
+    "The rhythm shown is approximate because the beat is estimated."
+  ]
+}

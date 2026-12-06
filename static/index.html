@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Swarlipi: hum a tune, get sargam and sheet music</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/vendor/abcjs-basic-min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>🎵 Swarlipi <span class="deva">स्वरलिपि</span></h1>
+    <p class="tagline">Hum, sing or play a tune. Get it written in Indian sargam and Western notation, and learn which raga or scale it sounds like.</p>
+    <p id="demo-banner" class="banner" hidden>Demo mode: transcription works fully, and the built-in samples have example explanations. Add an API key to explain your own singing.</p>
+  </header>
+
+  <main>
+    <section class="card" id="input-card">
+      <div class="tabs" role="tablist">
+        <button role="tab" class="tab active" data-tab="record">🎤 Record</button>
+        <button role="tab" class="tab" data-tab="file">📁 Audio file</button>
+        <button role="tab" class="tab" data-tab="type">⌨️ Type sargam</button>
+        <button role="tab" class="tab" data-tab="sample">✨ Try a sample</button>
+      </div>
+
+      <div class="panel" data-panel="record">
+        <p class="hint">Hum or sing one note at a time, in a quiet room. "Aa" or "la" works better than words. Up to about 3 minutes.</p>
+        <button id="rec-btn" class="big">● Start recording</button>
+        <div id="live" class="live" hidden>
+          <div class="live-note" id="live-note">–</div>
+          <div class="meter"><div id="cents-needle" class="needle"></div></div>
+          <div class="live-meta"><span id="live-time">0.0 s</span> · <span id="live-level">quiet</span></div>
+        </div>
+      </div>
+
+      <div class="panel" data-panel="file" hidden>
+        <p class="hint">A recording of one voice or one instrument (mp3, m4a, wav, ogg). Songs with backing music will not work well.</p>
+        <input type="file" id="file-input" accept="audio/*">
+        <div id="file-progress" class="hint"></div>
+      </div>
+
+      <div class="panel" data-panel="type" hidden>
+        <p class="hint">Letters: <code>S r R g G m M P d D n N</code> (lowercase r g d n are komal, capital M is tivra). Lower octave <code>N.</code>, upper octave <code>S'</code>, hold a note with <code>-</code>.</p>
+        <textarea id="sargam-input" rows="3" placeholder="S R G m P - D N S' -"></textarea>
+      </div>
+
+      <div class="panel" data-panel="sample" hidden>
+        <div id="sample-list" class="samples"></div>
+      </div>
+
+      <div class="options">
+        <label>Sa (home note)
+          <select id="sa-select">
+            <option value="auto">Detect</option>
+          </select>
+        </label>
+        <label>Tempo
+          <input type="number" id="bpm-input" min="0" max="300" placeholder="auto" title="Beats per minute, blank to estimate">
+        </label>
+        <label>Language
+          <select id="lang-select"></select>
+        </label>
+      </div>
+      <div class="actions">
+        <button id="transcribe-btn" class="primary" disabled>Write it out</button>
+        <span id="status" class="status" role="status"></span>
+      </div>
+    </section>
+
+    <section class="card" id="result" hidden>
+      <div class="result-head">
+        <h2 id="r-title"></h2>
+        <div class="chips" id="r-chips"></div>
+      </div>
+      <div id="r-warnings"></div>
+
+      <h3>Sargam</h3>
+      <div id="r-sargam" class="sargam"></div>
+      <div id="r-deva" class="sargam deva"></div>
+
+      <h3>Western notation</h3>
+      <div id="r-staff" class="staff"></div>
+      <div class="row">
+        <button id="play-btn">▶ Play back</button>
+        <button id="abc-btn">⬇ Download ABC</button>
+        <button id="copy-btn">Copy sargam</button>
+      </div>
+      <p id="r-western" class="mono small"></p>
+
+      <h3>Notes you used</h3>
+      <div id="r-shares" class="shares"></div>
+
+      <h3>Closest by notes alone</h3>
+      <div id="r-candidates" class="candidates"></div>
+      <p class="hint">This only compares which notes you sang. A raga also depends on how the melody moves, so ask Claude below.</p>
+
+      <div class="actions">
+        <button id="explain-btn" class="primary">✨ Explain the raga and give me practice tips</button>
+        <span id="explain-status" class="status" role="status"></span>
+      </div>
+    </section>
+
+    <section class="card" id="explanation" hidden>
+      <p id="x-note" class="banner" hidden></p>
+      <p id="x-summary" class="lead"></p>
+      <h3>Likely ragas</h3>
+      <div id="x-ragas"></div>
+      <div class="two">
+        <div><h3>Western scale</h3><p id="x-western"></p></div>
+        <div><h3>Mood and time</h3><p id="x-mood"></p></div>
+      </div>
+      <h3>Your pitch</h3>
+      <p id="x-intonation"></p>
+      <h3>Practice tips</h3>
+      <ul id="x-tips"></ul>
+      <h3>Exercises</h3>
+      <div id="x-exercises"></div>
+      <div id="x-songs-wrap"><h3>Songs to explore</h3><ul id="x-songs"></ul></div>
+      <h3>Keep in mind</h3>
+      <ul id="x-caveats" class="small"></ul>
+    </section>
+  </main>
+
+  <footer>
+    Pitch detection runs in your browser; your recording is never uploaded. Only the detected notes are sent to Claude for the explanation.
+    Automatic transcription makes mistakes: check it by ear, and treat raga guesses as a starting point for learning with a teacher.
+  </footer>
+
+  <script type="module" src="/static/app.js"></script>
+</body>
+</html>

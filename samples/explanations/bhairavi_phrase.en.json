@@ -1,0 +1,69 @@
+{
+  "summary": "This phrase uses komal (flat) Re, Ga, Dha and Ni with shuddha Ma and Pa. That gives it a soft, tender and slightly sad colour. It climbs from Sa to upper Sa and comes back, which shows the full Bhairavi scale.",
+  "likely_ragas": [
+    {
+      "name": "Bhairavi",
+      "carnatic_equivalent": "Hanumatodi (scale)",
+      "thaat": "Bhairavi",
+      "fit": "strong",
+      "why": "All four flat notes r g d n are used together with shuddha m and P, which is the Bhairavi note set. The phrase S r g m P and its return are a simple, typical Bhairavi movement.",
+      "swaras_heard": [
+        "S",
+        "r",
+        "g",
+        "m",
+        "P",
+        "d",
+        "n"
+      ],
+      "swaras_not_heard": []
+    },
+    {
+      "name": "Asavari",
+      "carnatic_equivalent": "Natabhairavi",
+      "thaat": "Asavari",
+      "fit": "weak",
+      "why": "Asavari is similar but uses shuddha Re. Because komal Re is clearly present here, Asavari is unlikely.",
+      "swaras_heard": [
+        "S",
+        "g",
+        "m",
+        "P",
+        "d",
+        "n"
+      ],
+      "swaras_not_heard": [
+        "R"
+      ]
+    }
+  ],
+  "western_scale": {
+    "name": "E Phrygian",
+    "why": "A minor scale with a flattened second (F natural over E) is the Phrygian mode, which matches Bhairavi's notes."
+  },
+  "mood_and_time": "Traditionally a morning raga, but Bhairavi is sung at any time and often closes a concert. Its mood is described as devotional and full of longing (karuna and bhakti rasa).",
+  "intonation_feedback": "These sample notes were typed in, so they are perfectly in tune. When you sing it yourself, the page will show which swaras drifted sharp or flat.",
+  "practice_tips": [
+    "Komal Re is easy to sing too high. Practise S r S r slowly with a drone on E and keep r very close to Sa.",
+    "Sing the scale up and down slowly before adding any speed.",
+    "Listen to recordings of Bhairavi thumris to hear how singers bend the komal notes gently."
+  ],
+  "exercises": [
+    {
+      "title": "Bhairavi scale",
+      "sargam": "S r g m P d n S' , S' n d P m g r S",
+      "how": "At 60 bpm, three times, with a drone. Then sing it in pairs: S r, r g, g m ..."
+    },
+    {
+      "title": "Komal Re control",
+      "sargam": "S r S , r g r S , n. S r S",
+      "how": "Very slowly. Each time you land on r, hold it for two beats and compare with the drone."
+    }
+  ],
+  "songs_to_explore": [
+    "Babul mora naihar chhooto hi jaye (thumri in Bhairavi)"
+  ],
+  "caveats": [
+    "Many light songs in Bhairavi also borrow shuddha notes; a short phrase only shows the basic scale."
+  ]
+}

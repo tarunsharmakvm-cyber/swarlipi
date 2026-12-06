@@ -1,0 +1,64 @@
+{
+  "summary": "This phrase uses only five notes, Sa Re Ga Pa Dha, and never touches Ma or Ni. Five-note scales like this sound open, calm and bright. The phrase circles around Ga and returns to Sa, which is very typical of raga Bhupali.",
+  "likely_ragas": [
+    {
+      "name": "Bhupali",
+      "carnatic_equivalent": "Mohanam",
+      "thaat": "Kalyan",
+      "fit": "strong",
+      "why": "Exactly the five notes S R G P D are used with no Ma or Ni, and Ga gets the most attention, which matches Bhupali where Ga is the most important note.",
+      "swaras_heard": [
+        "S",
+        "R",
+        "G",
+        "P",
+        "D"
+      ],
+      "swaras_not_heard": []
+    },
+    {
+      "name": "Deshkar",
+      "carnatic_equivalent": "",
+      "thaat": "Bilawal",
+      "fit": "possible",
+      "why": "Deshkar uses the same five notes but centres on Pa and Dha in the upper half. This phrase stays around Ga and Re, so Bhupali fits better.",
+      "swaras_heard": [
+        "S",
+        "R",
+        "G",
+        "P",
+        "D"
+      ],
+      "swaras_not_heard": []
+    }
+  ],
+  "western_scale": {
+    "name": "D major pentatonic",
+    "why": "D E F# A B is the major pentatonic scale, used in folk tunes all over the world."
+  },
+  "mood_and_time": "Traditionally Bhupali is sung in the first part of the night. Its mood is described as serene and devotional.",
+  "intonation_feedback": "These sample notes were typed in, so they are perfectly in tune. When you sing it yourself, the page will show which swaras drifted sharp or flat.",
+  "practice_tips": [
+    "Use a drone on D and sing Ga long and steady; it is the most important note in Bhupali.",
+    "Practise the jump from Ga to Pa and from Dha to upper Sa, since there is no Ma or Ni to step through.",
+    "Sing the phrase G R S slowly and let it rest on Sa."
+  ],
+  "exercises": [
+    {
+      "title": "Bhupali scale",
+      "sargam": "S R G P D S' , S' D P G R S",
+      "how": "Slowly at 60 bpm, then at 90 bpm. Keep every note clear without sliding."
+    },
+    {
+      "title": "Ga focus",
+      "sargam": "G - R S , D. S R G - , G P G R S",
+      "how": "Hold each G for two beats and check it against the drone."
+    }
+  ],
+  "songs_to_explore": [
+    "Jyoti kalash chhalke (film Bhabhi Ki Chudiyan, 1961)"
+  ],
+  "caveats": [
+    "Bhupali and Deshkar share the same notes; only the way the melody moves tells them apart."
+  ]
+}

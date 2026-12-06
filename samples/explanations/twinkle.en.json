@@ -1,0 +1,72 @@
+{
+  "summary": "This is the well-known nursery tune. It uses six notes, Sa Re Ga ma Pa Dha, all shuddha, and never touches Ni. It starts on Sa, jumps up to Pa and Dha, and walks back down to Sa, like the major scale.",
+  "likely_ragas": [
+    {
+      "name": "Bilawal",
+      "carnatic_equivalent": "Shankarabharanam",
+      "thaat": "Bilawal",
+      "fit": "possible",
+      "why": "Every note is shuddha, so the melody fits the Bilawal thaat, the Indian major scale. It is a simple children's tune rather than a raga composition, so it has no raga-specific phrases.",
+      "swaras_heard": [
+        "S",
+        "R",
+        "G",
+        "m",
+        "P",
+        "D"
+      ],
+      "swaras_not_heard": [
+        "N"
+      ]
+    },
+    {
+      "name": "Khamaj",
+      "carnatic_equivalent": "Harikambhoji (scale)",
+      "thaat": "Khamaj",
+      "fit": "weak",
+      "why": "Without Ni we cannot tell if Ni would be shuddha (Bilawal) or komal (Khamaj), so Khamaj's notes also fit.",
+      "swaras_heard": [
+        "S",
+        "R",
+        "G",
+        "m",
+        "P",
+        "D"
+      ],
+      "swaras_not_heard": [
+        "N",
+        "n"
+      ]
+    }
+  ],
+  "western_scale": {
+    "name": "C major",
+    "why": "C D E F G A are the first six notes of the C major scale, and the tune starts and ends on C."
+  },
+  "mood_and_time": "As a children's tune it has no traditional time. Bilawal itself is traditionally a morning raga with a cheerful, open mood.",
+  "intonation_feedback": "These sample notes were typed in, so they are perfectly in tune. When you sing it yourself, the page will show which swaras drifted sharp or flat.",
+  "practice_tips": [
+    "Tunes you already know are great for learning sargam: sing the words, then sing the same tune in sargam.",
+    "The jump from Sa to Pa is a perfect fifth. Practise S P S P with a drone until it feels natural.",
+    "Try singing the same tune with Sa on a different note to feel how sargam stays the same while Western names change."
+  ],
+  "exercises": [
+    {
+      "title": "Sing it in sargam",
+      "sargam": "S S P P D D P - , m m G G R R S -",
+      "how": "First with the words, then with sargam names, then with your eyes closed."
+    },
+    {
+      "title": "Fifth jumps",
+      "sargam": "S P , R D , G N , m S'",
+      "how": "Slowly, two beats per note. These are all perfect fifths, the same jump as the opening."
+    }
+  ],
+  "songs_to_explore": [
+    "Mozart's 12 Variations on 'Ah vous dirai-je, maman' (K. 265), the same tune"
+  ],
+  "caveats": [
+    "A nursery tune does not belong to a raga; the raga names here only describe its notes.",
+    "Ni is never sung, so the scale could equally be read as Mixolydian or Khamaj."
+  ]
+}
